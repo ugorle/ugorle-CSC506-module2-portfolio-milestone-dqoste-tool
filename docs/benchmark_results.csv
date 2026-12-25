@@ -1,0 +1,5 @@
+Array Size (n),Linear Avg Time (ns),Linear Comparisons,Binary Avg Time (ns),Binary Comparisons,Speedup Factor
+100,2544.4,100,585.4,6,4.35
+1000,23745.6,1000,669.8,9,35.45
+10000,269302.4,10000,1465.2,13,183.8
+100000,2522832.4,100000,2170.6,16,1162.27
